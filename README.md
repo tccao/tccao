@@ -43,16 +43,16 @@ Here are some of the technologies I've been working with:
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/jupyter/jupyter-icon.svg" alt="jupyter" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/microsoft_powerbi/microsoft_powerbi-icon.svg" alt="powerbi" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/marclelijveld/Power-BI-Icons/refs/heads/main/SVG/Power-BI.svg" alt="powerbi" width="40" height="40"/>
 </p>
 
 ---
 
-- 🔭 I’m currently working on building projects in AI/ML and starting a short practical blog on statistic!
+- 🔭 I’m currently working on building projects in AI/ML
 - 🌱 I’m currently learning Javascript and TypeScript
 - 👯 I’m looking to collaborate on AI/ML/Front-end development
-- 🤔 I’m looking for help with: Software Development Career Path
-- 💬 Ask me about: Anything
+- 🤔 I’m looking for help with: Software Development Career
+- 💬 Ask me about: anything
 - 📫 How to reach me: LinkedIn and Github
 - 😄 Pronouns: He/him
 - ⚡ Fun fact: I once got food poisoning for 3 days from eating my own culture's food 🤢
