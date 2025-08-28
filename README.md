@@ -1,6 +1,6 @@
 # Hi there, I'm Tinh Cao 👋
 
-I started with a triple-major, so naturally, I'm now collecting tech skills. I love turning data into compelling stories and now I'm learning to make those stories look beautiful on the web. Let's connect!
+I started with a triple-major, so naturally, tech skills can't escape me. I love turning data into compelling stories and now I'm learning to make those stories look beautiful on the web. Let's connect!
 
 ## Skill Set 💪
 
