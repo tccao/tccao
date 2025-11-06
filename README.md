@@ -48,9 +48,9 @@ Here are some of the technologies I've been working with:
 
 ---
 
-- 🔭 I’m currently working on building projects in AI/ML
+- 🔭 I’m currently working on building projects in SWE and AI/ML
 - 🌱 I’m currently learning Javascript and TypeScript
-- 👯 I’m looking to collaborate on AI/ML/Front-end development
+- 👯 I’m looking to collaborate on AI/ML/Full-stack development
 - 🤔 I’m looking for help with: Software Development Career
 - 💬 Ask me about: anything
 - 📫 How to reach me: LinkedIn and Github
