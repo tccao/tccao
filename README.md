@@ -16,12 +16,6 @@ A production-oriented cloud infrastructure management simulator with registratio
 
 **Stack:** React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL, Docker, AWS EC2, CloudWatch, Cost Explorer, Vercel, Render, pytest, and GitHub Actions.
 
-### [4DOTS Landing Page](https://github.com/4DOTS-hub/4DOTS) · [Live demo](https://4dots.pages.dev/)
-
-A secure, dependency-free lead-capture workflow delivered for a client using Cloudflare Pages and Google Apps Script. It includes Turnstile bot protection, server-side validation, private Google Sheet writes, formula-injection defense, security headers, automated contract tests, and CI.
-
-**Stack:** JavaScript, Python, Cloudflare Pages, Google Apps Script, Google Sheets, pytest, and GitHub Actions.
-
 ### [Stock Portfolio Optimization](https://github.com/tccao/StockPortfolioOptimizationSP600_XLKinR)
 
 A quantitative-finance project applying CAPM-based analysis and log returns to portfolio allocation across S&P 600 and XLK assets.
